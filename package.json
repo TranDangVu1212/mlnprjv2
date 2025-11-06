@@ -1,0 +1,42 @@
+{
+  "name": "dong-tien-qua-cac-trieu-dai",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.0.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@types/node": "^20.10.5",
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "typescript": "^5.3.3",
+    "framer-motion": "^10.16.16",
+    "three": "^0.159.0",
+    "@react-three/fiber": "^8.15.12",
+    "@react-three/drei": "^9.92.7",
+    "recharts": "^2.10.3",
+    "d3-dsv": "^3.0.1",
+    "d3-scale": "^4.0.2",
+    "d3-array": "^3.2.4",
+    "lucide-react": "^0.298.0",
+    "clsx": "^2.1.0",
+    "tailwind-merge": "^2.2.0",
+    "react-use-measure": "^2.1.1",
+    "zustand": "^4.4.7"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0",
+    "postcss": "^8.4.32",
+    "autoprefixer": "^10.4.16",
+    "@types/d3-dsv": "^3.0.7",
+    "@types/d3-scale": "^4.0.8",
+    "@types/d3-array": "^3.2.1",
+    "@types/three": "^0.159.0"
+  }
+}

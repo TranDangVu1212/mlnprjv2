@@ -1,0 +1,1806 @@
+{
+  "metadata": {
+    "totalArtifacts": 40,
+    "periods": [
+      "feudal",
+      "french-colonial",
+      "post-revolution",
+      "modern"
+    ],
+    "eras": [
+      "Nhà Đinh",
+      "Nhà Tiền Lê",
+      "Nhà Lý",
+      "Nhà Hồ",
+      "Hậu Lê – Mạc – Lê Trung Hưng",
+      "Tây Sơn",
+      "Nhà Nguyễn",
+      "1885–1906",
+      "1906-1930",
+      "1930-1945",
+      "1945-1954",
+      "1945–1951",
+      "1951-1954",
+      "1954–1975 (Miền Bắc)",
+      "1954–1975 (Miền Nam)",
+      "1990 - nay"
+    ],
+    "yearRange": {
+      "start": 970,
+      "end": 1990
+    },
+    "lastUpdated": "2025-11-06T14:32:31.929Z"
+  },
+  "artifacts": [
+    {
+      "id": "feudal-001",
+      "period": "feudal",
+      "era": "Nhà Đinh",
+      "year": "970",
+      "yearStart": 970,
+      "yearEnd": 970,
+      "images": {
+        "thumbnail": "/images/feudal/nha-dinh/Nhà Đinh 1.jpg",
+        "gallery": [
+          "/images/feudal/nha-dinh/Nhà Đinh 1.jpg"
+        ]
+      },
+      "title": "Thái Bình Hưng Bảo",
+      "titleVietnamese": "Thái Bình Hưng Bảo",
+      "description": "(太平興寶) là tên gọi đồng tiền đầu tiên của Việt Nam do nhà Đinh là một triều đại của người Việt cho đúc bắt đầu từ năm 970. Tiền Thái Bình hưng bảo ra đời góp phần khẳng định nền độc lập tự chủ của dân tộc Việt Nam trên các lĩnh vực kinh tế, chính trị, ngoại giao, văn hóa mà Đinh Tiên Hoàng đã xác lập",
+      "tags": [
+        "feudal",
+        "Nhà Đinh",
+        "970"
+      ]
+    },
+    {
+      "id": "feudal-002",
+      "period": "feudal",
+      "era": "Nhà Đinh",
+      "year": "970",
+      "yearStart": 970,
+      "yearEnd": 970,
+      "images": {
+        "thumbnail": "/images/feudal/nha-dinh/Nhà Đinh 2.jpg",
+        "gallery": [
+          "/images/feudal/nha-dinh/Nhà Đinh 2.jpg"
+        ]
+      },
+      "title": "Thái Bình Hưng Bảo - Đặc điểm",
+      "titleVietnamese": "Thái Bình Hưng Bảo - Đặc điểm",
+      "description": "Các nhà khảo cổ học đã phát hiện ra rằng đồng tiền Thái Bình Hưng Bảo có ba loại khác nhau, với đường kính khoảng 22 mm và có lỗ vuông ở giữa. Mặt sau (lưng) của đồng tiền có chữ Đinh",
+      "tags": [
+        "feudal",
+        "Nhà Đinh",
+        "970"
+      ]
+    },
+    {
+      "id": "feudal-003",
+      "period": "feudal",
+      "era": "Nhà Đinh",
+      "year": "970",
+      "yearStart": 970,
+      "yearEnd": 970,
+      "images": {
+        "thumbnail": "/images/feudal/nha-dinh/Nhà Đinh 3.jpg",
+        "gallery": [
+          "/images/feudal/nha-dinh/Nhà Đinh 3.jpg"
+        ]
+      },
+      "title": "Thái Bình Hưng Bảo - Ý nghĩa chữ",
+      "titleVietnamese": "Thái Bình Hưng Bảo - Ý nghĩa chữ",
+      "description": "Trên mặt đồng tiền ghi bốn chữ Hán Thái Bình Hưng Bảo-太平興寶 đọc chéo,tuần tự từ trên xuống dưới,từ phải sang trái.Trong đó,hai chữ Thái Bình-太平 là chỉ niên hiệu vua,với hàm ý thể hiện ước muốn thiên hạ được thái bình,yên ổn. Còn hai chữ Hưng Bảo-興寶 với chữ Hưng trên đồng tiền đi đôi với chữ Bảo đã nói lên mong muốn cho đất nước,xã hội,kinh tế được hưng thịnh,phát triển",
+      "tags": [
+        "feudal",
+        "Nhà Đinh",
+        "970"
+      ]
+    },
+    {
+      "id": "feudal-004",
+      "period": "feudal",
+      "era": "Nhà Đinh",
+      "year": "970",
+      "yearStart": 970,
+      "yearEnd": 970,
+      "images": {
+        "thumbnail": "/images/feudal/nha-dinh/Nhà Đinh 4.jpg",
+        "gallery": [
+          "/images/feudal/nha-dinh/Nhà Đinh 4.jpg"
+        ]
+      },
+      "title": "Thái Bình Hưng Bảo - Tranh luận",
+      "titleVietnamese": "Thái Bình Hưng Bảo - Tranh luận",
+      "description": "Có tranh luận về việc chữ 大 (Đại) hay 太 (Thái) mới là chữ chính xác trên tiền — mặc dù niên hiệu là Thái Bình. Nhưng chữ Thái-太 trên tiền lại không có nét chấm hay phẩy dưới chữ Đại- 大 nên việc đọc tên tiền là Thái Bình hay Đại Bình cho đến nay vẫn còn nhiều tranh cãi",
+      "tags": [
+        "feudal",
+        "Nhà Đinh",
+        "970"
+      ]
+    },
+    {
+      "id": "feudal-005",
+      "period": "feudal",
+      "era": "Nhà Tiền Lê",
+      "year": "984",
+      "yearStart": 984,
+      "yearEnd": 984,
+      "images": {
+        "thumbnail": "/images/feudal/nha-tien-le/Nhà Tiền Lê 1.jpg",
+        "gallery": [
+          "/images/feudal/nha-tien-le/Nhà Tiền Lê 1.jpg"
+        ]
+      },
+      "title": "Thiên Phúc Trấn Bảo",
+      "titleVietnamese": "Thiên Phúc Trấn Bảo",
+      "description": "Tiền cổ Thiên Phúc Trấn Bảo là loại tiền được cho đúc và lưu hành dưới đời vua Lê Đại Hành triều đại nhà Tiền Lê.Đây được coi là loại tiền thứ hai của người Việt sau loại tiền Thái Bình Hưng Bảo do nhà Đinh cho đúc trước đó.",
+      "tags": [
+        "feudal",
+        "Nhà Tiền Lê",
+        "984"
+      ]
+    },
+    {
+      "id": "feudal-006",
+      "period": "feudal",
+      "era": "Nhà Tiền Lê",
+      "year": "984",
+      "yearStart": 984,
+      "yearEnd": 984,
+      "images": {
+        "thumbnail": "/images/feudal/nha-tien-le/Nhà Tiền Lê 2.jpg",
+        "gallery": [
+          "/images/feudal/nha-tien-le/Nhà Tiền Lê 2.jpg"
+        ]
+      },
+      "title": "Thiên Phúc Trấn Bảo - Hình dạng",
+      "titleVietnamese": "Thiên Phúc Trấn Bảo - Hình dạng",
+      "description": "Tiền Thiên Phúc Trấn Bảo-天福鎮寶 được đúc và lưu hành dưới triều đại Tiền Lê có dạng hình tròn lỗ vuông thể hiện quan niệm trời tròn đất vuông của con người khi xưa",
+      "tags": [
+        "feudal",
+        "Nhà Tiền Lê",
+        "984"
+      ]
+    },
+    {
+      "id": "feudal-007",
+      "period": "feudal",
+      "era": "Nhà Tiền Lê",
+      "year": "984",
+      "yearStart": 984,
+      "yearEnd": 984,
+      "images": {
+        "thumbnail": "/images/feudal/nha-tien-le/Nhà Tiền Lê 3.jpg",
+        "gallery": [
+          "/images/feudal/nha-tien-le/Nhà Tiền Lê 3.jpg"
+        ]
+      },
+      "title": "Thiên Phúc Trấn Bảo - Ý nghĩa",
+      "titleVietnamese": "Thiên Phúc Trấn Bảo - Ý nghĩa",
+      "description": "Mặt trước của đồng tiền có ghi bốn chữ Thiên Phúc Trấn Bảo-天福鎮寶 được đọc chéo,tuần tự từ trên xuống dưới,từ phải qua trái.Trong đó hai chữ Thiên Phúc-天福 là chỉ niên hiệu của nhà vua với ý nghĩa là Trời ban phúc.Hai chữ còn lại Trấn Bảo-鎮寶 dùng để chỉ loại tiền",
+      "tags": [
+        "feudal",
+        "Nhà Tiền Lê",
+        "984"
+      ]
+    },
+    {
+      "id": "feudal-008",
+      "period": "feudal",
+      "era": "Nhà Lý",
+      "year": "1010",
+      "yearStart": 1010,
+      "yearEnd": 1010,
+      "images": {
+        "thumbnail": "/images/feudal/nha-ly/Nhà Lý 1.jpg",
+        "gallery": [
+          "/images/feudal/nha-ly/Nhà Lý 1.jpg"
+        ]
+      },
+      "title": "Thuận Thiên Đại Bảo",
+      "titleVietnamese": "Thuận Thiên Đại Bảo",
+      "description": "Khi lên ngôi vua Lý Thái Tổ đã cho thực hiện một trong những chính sách về kinh tế đó chính là đúc tiền phục vụ cho đời sống buôn bán,giao thương trong nước cũng như để thể hiện sự tồn tại của vương triều cho ngàn đời hậu thế.Tên tiền là Thuận Thiên Đại Bảo-順 天 大 寶",
+      "tags": [
+        "feudal",
+        "Nhà Lý",
+        "1010"
+      ]
+    },
+    {
+      "id": "feudal-009",
+      "period": "feudal",
+      "era": "Nhà Lý",
+      "year": "1010",
+      "yearStart": 1010,
+      "yearEnd": 1010,
+      "images": {
+        "thumbnail": "/images/feudal/nha-ly/Nhà Lý 2.jpg",
+        "gallery": [
+          "/images/feudal/nha-ly/Nhà Lý 2.jpg"
+        ]
+      },
+      "title": "Thuận Thiên Đại Bảo - Hình dạng",
+      "titleVietnamese": "Thuận Thiên Đại Bảo - Hình dạng",
+      "description": "Tiền đồng do vua Lý Thái Tổ cho đúc có dạng hình tròn,lỗ vuông nhằm biểu tượng cho nhân quan vũ trụ của con người khi ấy là trời tròn đất vuông.Trên mặt trước của đồng tiền có ghi bốn chữ Hán đối xứng cân chỉnh ở các cạnh của lỗ vuông,đọc chéo",
+      "tags": [
+        "feudal",
+        "Nhà Lý",
+        "1010"
+      ]
+    },
+    {
+      "id": "feudal-010",
+      "period": "feudal",
+      "era": "Nhà Lý",
+      "year": "1010",
+      "yearStart": 1010,
+      "yearEnd": 1010,
+      "images": {
+        "thumbnail": "/images/feudal/nha-ly/Nhà Lý 3.jpg",
+        "gallery": [
+          "/images/feudal/nha-ly/Nhà Lý 3.jpg"
+        ]
+      },
+      "title": "Thuận Thiên Đại Bảo - Ý nghĩa",
+      "titleVietnamese": "Thuận Thiên Đại Bảo - Ý nghĩa",
+      "description": "Hai chữ Thuận Thiên-順 天 là niên hiệu của vua,con hai chữ大 寶 là thể hiện đồng tiền có giá trị to",
+      "tags": [
+        "feudal",
+        "Nhà Lý",
+        "1010"
+      ]
+    },
+    {
+      "id": "feudal-011",
+      "period": "feudal",
+      "era": "Nhà Hồ",
+      "year": "1396",
+      "yearStart": 1396,
+      "yearEnd": 1396,
+      "images": {
+        "thumbnail": "/images/feudal/nha-ho/Thông Bảo Hội Sao vẽ lại.jpg",
+        "gallery": [
+          "/images/feudal/nha-ho/Thông Bảo Hội Sao vẽ lại.jpg"
+        ]
+      },
+      "title": "Thông Bảo Hội Sao",
+      "titleVietnamese": "Thông Bảo Hội Sao",
+      "description": "Thông Bảo Hội Sao là tiền giấy đầu tiên của Việt Nam, do Hồ Quý Ly ban hành vào năm 1396. Triều đình ra lệnh thu hồi toàn bộ tiền đồng và cấm dân chúng tàng trữ hay sử dụng tiền đồng; ai vi phạm bị coi như làm tiền giả.Tiền giấy được in với các họa tiết khác nhau để phân biệt mệnh giá: Tờ 10 đồng vẽ rêu, 30 đồng vẽ sóng, 1 tiền vẽ mây, 2 tiền vẽ rùa, 3 tiền vẽ lân, 5 tiền vẽ phượng, và 1 quan vẽ rồng.",
+      "tags": [
+        "feudal",
+        "Nhà Hồ",
+        "1396"
+      ]
+    },
+    {
+      "id": "feudal-012",
+      "period": "feudal",
+      "era": "Nhà Hồ",
+      "year": "1396",
+      "yearStart": 1396,
+      "yearEnd": 1396,
+      "images": {
+        "thumbnail": "/images/feudal/nha-ho/Thông Bảo Hội Sao vẽ lại 2.jpg",
+        "gallery": [
+          "/images/feudal/nha-ho/Thông Bảo Hội Sao vẽ lại 2.jpg"
+        ]
+      },
+      "title": "Thông Bảo Hội Sao - Thất bại",
+      "titleVietnamese": "Thông Bảo Hội Sao - Thất bại",
+      "description": "Chính sách này nhằm tập trung kim loại đồng để đúc vũ khí. Tuy nhiên, tiền giấy không được người dân tin dùng và chính sách này đã thất bại, không được triều đại sau kế thừa.Hiện tại không còn bất kỳ tờ tiền Thông Bảo Hội Sao nào còn sót lại. Tuy nhiên, dựa trên các ghi chép lịch sử, các nhà nghiên cứu đã phác họa lại.",
+      "tags": [
+        "feudal",
+        "Nhà Hồ",
+        "1396"
+      ]
+    },
+    {
+      "id": "feudal-013",
+      "period": "feudal",
+      "era": "Hậu Lê – Mạc – Lê Trung Hưng",
+      "year": "1740-1786",
+      "yearStart": 1740,
+      "yearEnd": 1740,
+      "images": {
+        "thumbnail": "/images/feudal/hau-le-mac-le-trung-hung/Cảnh Hưng Thông Bảo.jpg",
+        "gallery": [
+          "/images/feudal/hau-le-mac-le-trung-hung/Cảnh Hưng Thông Bảo.jpg"
+        ]
+      },
+      "title": "Cảnh Hưng Thông Bảo",
+      "titleVietnamese": "Cảnh Hưng Thông Bảo",
+      "description": "Cảnh Hưng Thông Bảo (景興通寶) là loại tiền đồng được đúc và lưu hành phổ biến dưới thời vua Lê Hiển Tông, niên hiệu Cảnh Hưng (1740–1786) thuộc triều Lê Trung Hưng. Đây là loại tiền kim loại phổ biến nhất trong thời kỳ này, có hình tròn, lỗ vuông ở giữa, đúc bằng đồng.Mặt trước của đồng tiền có bốn chữ Hán Cảnh Hưng Thông Bảo.Ngoài tiền lưu hành thông thường, triều đại này cũng đúc các đồng tiền thưởng (loại tiền lớn, hiếm) để ban cho những người có công.",
+      "tags": [
+        "feudal",
+        "Hậu Lê – Mạc – Lê Trung Hưng",
+        "1740-1786"
+      ]
+    },
+    {
+      "id": "feudal-014",
+      "period": "feudal",
+      "era": "Hậu Lê – Mạc – Lê Trung Hưng",
+      "year": "1470-1497",
+      "yearStart": 1470,
+      "yearEnd": 1470,
+      "images": {
+        "thumbnail": "/images/feudal/hau-le-mac-le-trung-hung/Hồng Đức Thông Bảo (洪德通寶).jpg",
+        "gallery": [
+          "/images/feudal/hau-le-mac-le-trung-hung/Hồng Đức Thông Bảo (洪德通寶).jpg"
+        ]
+      },
+      "title": "Hồng Đức Thông Bảo",
+      "titleVietnamese": "Hồng Đức Thông Bảo",
+      "description": "Hồng Đức Thông Bảo (洪德通寳) là đồng tiền được đúc dưới thời vua Lê Thánh Tông (niên hiệu Hồng Đức, 1470-1497), giai đoạn thịnh trị nhất của triều Hậu Lê (thường gọi là Hồng Đức Thịnh Trị).Đây là một trong những đồng tiền được đánh giá cao về mặt kỹ thuật đúc và chất lượng đồng. Tiền thường dày dặn, chữ viết sắc nét, gọn gàng.Giống như các loại tiền truyền thống, tiền có hình tròn, lỗ vuông ở giữa, mặt trước có 4 chữ Hán Hồng Đức Thông Bảo.Do được đúc trong thời kỳ đất nước phát triển rực rỡ, kinh tế phồn vinh, nhu cầu trao đổi lớn nên tiền Hồng Đức Thông Bảo được đúc với số lượng nhiều và được lưu hành rộng rãi, giữ vai trò quan trọng trong hệ thống tiền tệ thời Hậu Lê.",
+      "tags": [
+        "feudal",
+        "Hậu Lê – Mạc – Lê Trung Hưng",
+        "1470-1497"
+      ]
+    },
+    {
+      "id": "feudal-015",
+      "period": "feudal",
+      "era": "Tây Sơn",
+      "year": "1788-1802",
+      "yearStart": 1788,
+      "yearEnd": 1788,
+      "images": {
+        "thumbnail": "/images/feudal/tay-son/Tây Sơn 2.jpg",
+        "gallery": [
+          "/images/feudal/tay-son/Tây Sơn 2.jpg"
+        ]
+      },
+      "title": "Tiền Tây Sơn",
+      "titleVietnamese": "Tiền Tây Sơn",
+      "description": "Mục đích: Khẳng định chính quyền mới, thay thế tiền Lê – Nguyễn trước đó. Chất liệu: Chủ yếu đồng, ít kẽm (do khan hiếm đồng); vàng, bạc chỉ dùng để thưởng công hoặc nghi lễ.Hình dạng: Tròn, lỗ vuông giữa; đúc thủ công, nét chữ khắc nổi hơi thô.",
+      "tags": [
+        "feudal",
+        "Tây Sơn",
+        "1788-1802"
+      ]
+    },
+    {
+      "id": "feudal-016",
+      "period": "feudal",
+      "era": "Tây Sơn",
+      "year": "1788-1802",
+      "yearStart": 1788,
+      "yearEnd": 1788,
+      "images": {
+        "thumbnail": "/images/feudal/tay-son/Tây Sơn 1.jpg",
+        "gallery": [
+          "/images/feudal/tay-son/Tây Sơn 1.jpg"
+        ]
+      },
+      "title": "Tiền Tây Sơn - Các niên hiệu",
+      "titleVietnamese": "Tiền Tây Sơn - Các niên hiệu",
+      "description": "Niên hiệu: Thái Đức thông bảo, Quang Trung thông bảo/đại bảo, Cảnh Thịnh thông bảo/đại bảo, Bảo Hưng thông bảo.Đặc điểm: Kích thước không đều, số lượng lớn, lưu hành rộng ở miền Trung và Bắc Trung Bộ.(Nguồn: Báo Thanh Niên, Báo Thời Báo Ngân Hàng, Bảo tàng Lịch sử Quốc gia)",
+      "tags": [
+        "feudal",
+        "Tây Sơn",
+        "1788-1802"
+      ]
+    },
+    {
+      "id": "feudal-017",
+      "period": "feudal",
+      "era": "Nhà Nguyễn",
+      "year": "1926-1945",
+      "yearStart": 1926,
+      "yearEnd": 1926,
+      "images": {
+        "thumbnail": "/images/feudal/nha-nguyen/Nguyễn.jpg",
+        "gallery": [
+          "/images/feudal/nha-nguyen/Nguyễn.jpg"
+        ]
+      },
+      "title": "Bảo Đại Thông Bảo",
+      "titleVietnamese": "Bảo Đại Thông Bảo",
+      "description": "Hoàn cảnh: Vua cuối cùng triều Nguyễn, phát hành tiền tượng trưng song song với tiền Đông Dương. Chất liệu: Có đủ đồng – bạc – vàng.Bảo Đại thông bảo (đồng) → lưu hành.Bảo Đại bảo giám (bạc, vàng) → dùng trong lễ nghi, thưởng công.",
+      "tags": [
+        "feudal",
+        "Nhà Nguyễn",
+        "1926-1945"
+      ]
+    },
+    {
+      "id": "feudal-018",
+      "period": "feudal",
+      "era": "Nhà Nguyễn",
+      "year": "1926-1945",
+      "yearStart": 1926,
+      "yearEnd": 1926,
+      "images": {
+        "thumbnail": "/images/feudal/nha-nguyen/Nhà Nguyễn 2.jpg",
+        "gallery": [
+          "/images/feudal/nha-nguyen/Nhà Nguyễn 2.jpg"
+        ]
+      },
+      "title": "Bảo Đại Thông Bảo - Đặc điểm",
+      "titleVietnamese": "Bảo Đại Thông Bảo - Đặc điểm",
+      "description": "Đặc điểm: Dập máy tinh xảo, chữ 保大通寳 rõ nét, viền đều; có bản trang trí rồng phượng.Ý nghĩa: Là đồng tiền phong kiến cuối cùng trước khi Việt Nam chuyển sang thời kỳ hiện đại (sau 1945).(Nguồn: Báo Dân Việt, Báo Mới, Bảo tàng TP.HCM)",
+      "tags": [
+        "feudal",
+        "Nhà Nguyễn",
+        "1926-1945"
+      ]
+    },
+    {
+      "id": "french-colonial-019",
+      "period": "french-colonial",
+      "era": "1885–1906",
+      "year": "1885-1906",
+      "yearStart": 1885,
+      "yearEnd": 1885,
+      "images": {
+        "thumbnail": "/images/french-colonial/Dong bac Dong Duong 1900.jpg",
+        "gallery": [
+          "/images/french-colonial/Dong bac Dong Duong 1900.jpg"
+        ]
+      },
+      "title": "Piastre de Commerce",
+      "titleVietnamese": "Piastre de Commerce",
+      "description": "Tên tiền: Piastre de Commerce / Piastre de l'Indochine (đầu kỳ) Đơn vị: 1 piastre = 100 cent (hoặc centime).Cơ quan phát hành: Ngân hàng Đông Dương (Banque de l'Indochine – BIC)Đặc điểm:Năm 1885, đồng piastre bạc đầu tiên lưu hành chính thức khắp Đông Dương (thay thế tiền địa phương Nam – Bắc Kỳ).Tiền bạc 0.900, nặng 27,2156 g, hình Nữ thần Tự do ngồi, tượng trưng cho Cộng hòa Pháp.Song song, có tiền đồng, sapèque, cent (đục lỗ, ghi Hán – Pháp – Quốc ngữ).Chưa có tiền giấy phổ biến, giao dịch chủ yếu bằng bạc và đồng.Mục đích: thống nhất hệ tiền tệ giữa các xứ (Nam, Trung, Bắc, Lào, Campuchia).→ Giai đoạn hình thành hệ thống tiền tệ thuộc địa, còn mang nặng yếu tố kim loại và hình tượng Pháp hóa.",
+      "tags": [
+        "french-colonial",
+        "1885–1906",
+        "1885-1906"
+      ]
+    },
+    {
+      "id": "french-colonial-020",
+      "period": "french-colonial",
+      "era": "1906-1930",
+      "year": "1906-1930",
+      "yearStart": 1906,
+      "yearEnd": 1906,
+      "images": {
+        "thumbnail": "/images/french-colonial/Tien giay 1906-1930.png",
+        "gallery": [
+          "/images/french-colonial/Tien giay 1906-1930.png"
+        ]
+      },
+      "title": "Piastre de l'Indochine",
+      "titleVietnamese": "Piastre de l'Indochine",
+      "description": "Tên tiền: Piastre de l'Indochine Đơn vị: Piastre – Cent.Cơ quan phát hành: Ngân hàng Đông Dương (BIC).Đặc điểm:Lần đầu xuất hiện tiền giấy quy mô lớn, in tại Paris hoặc Hà Nội.Trên tiền có hình ba thiếu nữ Đông Dương (Việt, Lào, Khmer) – biểu tượng văn hóa bản xứ dưới ảnh hưởng Pháp.Tiền giấy và tiền kim loại cùng lưu hành song song.Có đủ mệnh giá: 1, 5, 20, 100, 500 piastre.Chữ trên tiền bằng Pháp, Hán, Quốc ngữ, Khmer, Lào.Tiền xu vẫn duy trì nhưng dần giảm hàm lượng bạc do khủng hoảng giá bạc (nhất là sau Thế chiến I).→ Giai đoạn vàng của đồng Đông Dương, phản ánh quyền lực tài chính của Pháp ở Viễn Đông.",
+      "tags": [
+        "french-colonial",
+        "1906-1930",
+        "1906-1930"
+      ]
+    },
+    {
+      "id": "french-colonial-021",
+      "period": "french-colonial",
+      "era": "1930-1945",
+      "year": "1930-1945",
+      "yearStart": 1930,
+      "yearEnd": 1930,
+      "images": {
+        "thumbnail": "/images/french-colonial/Tien giay 1906-1930.png",
+        "gallery": [
+          "/images/french-colonial/Tien giay 1906-1930.png"
+        ]
+      },
+      "title": "Piastre Đông Dương - Thời kỳ khủng hoảng",
+      "titleVietnamese": "Piastre Đông Dương - Thời kỳ khủng hoảng",
+      "description": "Tên tiền: Piastre Đông Dương Cơ quan phát hành: Banque de l'Indochine (vẫn do Pháp kiểm soát, sau đó Nhật chiếm).Đặc điểm:Ảnh hưởng khủng hoảng kinh tế 1929–1933, giá bạc rớt mạnh → Pháp giảm độ bạc, thay bằng niken, đồng, nhôm.Nhiều mẫu tiền mới (20 cent, 10 cent, 5 cent) bằng hợp kim, tiền nhôm xuất hiện.1940–1945, Nhật chiếm Đông Dương → cho phép lưu hành tiền quân phiệt Nhật (yen Đông Dương) song song với piastre.Mất ổn định tiền tệ, lạm phát tăng, người dân tích trữ bạc và vàng.→ Giai đoạn suy yếu của đồng Đông Dương, bị chiến tranh và chiếm đóng làm mất giá trị thực.",
+      "tags": [
+        "french-colonial",
+        "1930-1945",
+        "1930-1945"
+      ]
+    },
+    {
+      "id": "french-colonial-022",
+      "period": "french-colonial",
+      "era": "1945-1954",
+      "year": "1945-1954",
+      "yearStart": 1945,
+      "yearEnd": 1945,
+      "images": {
+        "thumbnail": "/images/french-colonial/1945-1954 song hanh.jpg",
+        "gallery": [
+          "/images/french-colonial/1945-1954 song hanh.jpg"
+        ]
+      },
+      "title": "Piastre Đông Dương và Giấy bạc Việt Minh",
+      "titleVietnamese": "Piastre Đông Dương và Giấy bạc Việt Minh",
+      "description": "Tên tiền: Piastre Đông Dương (Pháp) và Giấy bạc Việt Minh Cơ quan phát hành:Vùng Pháp kiểm soát: Banque de l'Indochine và Cục Quản lý tiền tệ Pháp.Vùng kháng chiến: Chính phủ Việt Minh phát hành Giấy bạc Cụ Hồ (Việt Nam Dân chủ Cộng hòa).Đặc điểm:Pháp vẫn in piastre bằng niken – đồng, nhôm và tiền giấy in ở Paris, Sài Gòn.Việt Minh phát hành tiền đồng Việt Nam để thay thế piastre trong vùng tự do.Sau Hiệp định Genève 1954, Pháp rút, hệ thống piastre Đông Dương chấm dứt hoàn toàn, thay bằng tiền quốc gia riêng ở Việt Nam, Lào, Campuchia.→ Giai đoạn cuối cùng, đánh dấu sự sụp đổ của hệ thống tiền thuộc địa Pháp và sự ra đời của tiền tệ độc lập.",
+      "tags": [
+        "french-colonial",
+        "1945-1954",
+        "1945-1954"
+      ]
+    },
+    {
+      "id": "post-revolution-023",
+      "period": "post-revolution",
+      "era": "1945–1951",
+      "year": "1945-1951",
+      "yearStart": 1945,
+      "yearEnd": 1945,
+      "images": {
+        "thumbnail": "/images/post-revolution/1945-1951 (1).jpg",
+        "gallery": [
+          "/images/post-revolution/1945-1951 (1).jpg"
+        ]
+      },
+      "title": "Giấy bạc Cụ Hồ",
+      "titleVietnamese": "Giấy bạc Cụ Hồ",
+      "description": "Giấy bạc Việt Nam Dân chủ Cộng hòa – Giấy bạc Cụ Hồ -Ngày phát hành đầu tiên: 31/1/1946.-Cơ quan phát hành: Bộ Tài chính Việt Nam Dân chủ Cộng hòa.-Tên gọi thường dùng: Giấy bạc Cụ Hồ (vì có in chân dung Chủ tịch Hồ Chí Minh).-Chất liệu: Giấy, in thủ công tại chiến khu (chủ yếu là Việt Bắc).-Mệnh giá: 1 đồng, 5 đồng, 10 đồng, 20 đồng, 50 đồng, 100 đồng.",
+      "tags": [
+        "post-revolution",
+        "1945–1951",
+        "1945-1951"
+      ]
+    },
+    {
+      "id": "post-revolution-024",
+      "period": "post-revolution",
+      "era": "1945–1951",
+      "year": "1945-1951",
+      "yearStart": 1945,
+      "yearEnd": 1945,
+      "images": {
+        "thumbnail": "/images/post-revolution/1945-1951 (2).jpg",
+        "gallery": [
+          "/images/post-revolution/1945-1951 (2).jpg"
+        ]
+      },
+      "title": "Giấy bạc Cụ Hồ - Thiết kế",
+      "titleVietnamese": "Giấy bạc Cụ Hồ - Thiết kế",
+      "description": "Đặc điểm thiết kế:+ Mặt trước: Chân dung Hồ Chí Minh, dòng chữ Việt Nam Dân chủ Cộng hòa.+ Mặt sau: Hoa văn dân tộc, số sê-ri, chữ ký Bộ trưởng Tài chính.+ Có ký hiệu A, B, C… để phân biệt từng đợt in.- Mục đích:+ Thay thế tiền Đông Dương của Pháp.+ Gây quỹ cho chính quyền kháng chiến.+ Tạo niềm tin vào nền tài chính độc lập.",
+      "tags": [
+        "post-revolution",
+        "1945–1951",
+        "1945-1951"
+      ]
+    },
+    {
+      "id": "post-revolution-025",
+      "period": "post-revolution",
+      "era": "1951-1954",
+      "year": "1951-1954",
+      "yearStart": 1951,
+      "yearEnd": 1951,
+      "images": {
+        "thumbnail": "/images/post-revolution/1951-1954 (1).jpg",
+        "gallery": [
+          "/images/post-revolution/1951-1954 (1).jpg"
+        ]
+      },
+      "title": "Tiền Ngân hàng Quốc gia Việt Nam",
+      "titleVietnamese": "Tiền Ngân hàng Quốc gia Việt Nam",
+      "description": "Bối cảnh: - Đến năm 1951, cuộc kháng chiến chống Pháp bước vào giai đoạn phát triển.- Cần có một cơ quan tài chính – ngân hàng thống nhất, có chức năng phát hành tiền, huy động vốn và quản lý tài chính cho cả nước.- Vì vậy, ngày 6/5/1951, Chủ tịch Hồ Chí Minh ký sắc lệnh thành lập Ngân hàng Quốc gia Việt Nam.",
+      "tags": [
+        "post-revolution",
+        "1951-1954",
+        "1951-1954"
+      ]
+    },
+    {
+      "id": "post-revolution-026",
+      "period": "post-revolution",
+      "era": "1951-1954",
+      "year": "1951-1954",
+      "yearStart": 1951,
+      "yearEnd": 1951,
+      "images": {
+        "thumbnail": "/images/post-revolution/1951-1954(2).jpg",
+        "gallery": [
+          "/images/post-revolution/1951-1954(2).jpg"
+        ]
+      },
+      "title": "Tiền Ngân hàng Quốc gia Việt Nam - Đặc điểm",
+      "titleVietnamese": "Tiền Ngân hàng Quốc gia Việt Nam - Đặc điểm",
+      "description": "Đặc điểm của tiền Ngân hàng Quốc gia Việt Nam (1951–1954)- Cơ quan phát hành: Ngân hàng Quốc gia Việt Nam.- Đơn vị tiền tệ: Đồng Việt Nam.- Chất liệu: Giấy in kỹ hơn, màu sắc đa dạng hơn so với giai đoạn 1946.-Các mệnh giá:+ 1 đồng, 5 đồng, 10 đồng, 20 đồng, 50 đồng, 100 đồng, 200 đồng, 500 đồng.",
+      "tags": [
+        "post-revolution",
+        "1951-1954",
+        "1951-1954"
+      ]
+    },
+    {
+      "id": "post-revolution-027",
+      "period": "post-revolution",
+      "era": "1951-1954",
+      "year": "1951-1954",
+      "yearStart": 1951,
+      "yearEnd": 1951,
+      "images": {
+        "thumbnail": "/images/post-revolution/1951-1954 (3).jpg",
+        "gallery": [
+          "/images/post-revolution/1951-1954 (3).jpg"
+        ]
+      },
+      "title": "Tiền Ngân hàng Quốc gia Việt Nam - Hình ảnh",
+      "titleVietnamese": "Tiền Ngân hàng Quốc gia Việt Nam - Hình ảnh",
+      "description": "Hình ảnh trên tiền:+ Hồ Chí Minh, Quốc huy, công nhân – nông dân – bộ đội, cảnh sản xuất, kháng chiến.-Khu vực sử dụng:+Chủ yếu lưu hành ở vùng tự do kháng chiến (miền Bắc),+Ở vùng tạm chiếm của Pháp vẫn dùng đồng Đông Dương.",
+      "tags": [
+        "post-revolution",
+        "1951-1954",
+        "1951-1954"
+      ]
+    },
+    {
+      "id": "post-revolution-028",
+      "period": "post-revolution",
+      "era": "1951-1954",
+      "year": "1951-1954",
+      "yearStart": 1951,
+      "yearEnd": 1951,
+      "images": {
+        "thumbnail": "/images/post-revolution/1951-1954 (4).jpg",
+        "gallery": [
+          "/images/post-revolution/1951-1954 (4).jpg"
+        ]
+      },
+      "title": "Tiền Ngân hàng Quốc gia Việt Nam - Kỹ thuật in",
+      "titleVietnamese": "Tiền Ngân hàng Quốc gia Việt Nam - Kỹ thuật in",
+      "description": "Kỹ thuật in:+Một số bản in được thực hiện ở Trung Quốc do điều kiện kháng chiến.+Màu sắc và chất lượng in cải thiện đáng kể so với giai đoạn đầu.",
+      "tags": [
+        "post-revolution",
+        "1951-1954",
+        "1951-1954"
+      ]
+    },
+    {
+      "id": "post-revolution-029",
+      "period": "post-revolution",
+      "era": "1951-1954",
+      "year": "1951-1954",
+      "yearStart": 1951,
+      "yearEnd": 1951,
+      "images": {
+        "thumbnail": "/images/post-revolution/1951-1954 (5).jpg",
+        "gallery": [
+          "/images/post-revolution/1951-1954 (5).jpg"
+        ]
+      },
+      "title": "Tiền Ngân hàng Quốc gia Việt Nam",
+      "titleVietnamese": "Tiền Ngân hàng Quốc gia Việt Nam",
+      "description": "Tiền lưu hành giai đoạn 1951-1954 với các mệnh giá khác nhau",
+      "tags": [
+        "post-revolution",
+        "1951-1954",
+        "1951-1954"
+      ]
+    },
+    {
+      "id": "post-revolution-030",
+      "period": "post-revolution",
+      "era": "1951-1954",
+      "year": "1951-1954",
+      "yearStart": 1951,
+      "yearEnd": 1951,
+      "images": {
+        "thumbnail": "/images/post-revolution/1951-1954 (6).jpg",
+        "gallery": [
+          "/images/post-revolution/1951-1954 (6).jpg"
+        ]
+      },
+      "title": "Tiền Ngân hàng Quốc gia Việt Nam",
+      "titleVietnamese": "Tiền Ngân hàng Quốc gia Việt Nam",
+      "description": "Tiền lưu hành giai đoạn 1951-1954 với các mệnh giá khác nhau",
+      "tags": [
+        "post-revolution",
+        "1951-1954",
+        "1951-1954"
+      ]
+    },
+    {
+      "id": "post-revolution-031",
+      "period": "post-revolution",
+      "era": "1954–1975 (Miền Bắc)",
+      "year": "1954-1975",
+      "yearStart": 1954,
+      "yearEnd": 1954,
+      "images": {
+        "thumbnail": "/images/post-revolution/50dongluuniemnhnn2001.webp",
+        "gallery": [
+          "/images/post-revolution/50dongluuniemnhnn2001.webp"
+        ]
+      },
+      "title": "Tiền Ngân hàng Nhà nước Việt Nam",
+      "titleVietnamese": "Tiền Ngân hàng Nhà nước Việt Nam",
+      "description": "Tên tiền: Đồng Việt Nam (VNĐ)Ngày phát hành: Đợt đầu phát hành sau cải cách tiền tệ năm 1959, thay thế tiền kháng chiến (1946–1954).Cơ quan phát hành: Ngân hàng Quốc gia Việt Nam (từ 1960 đổi tên thành Ngân hàng Nhà nước Việt Nam).Khu vực lưu hành: Toàn miền Bắc Việt Nam và một số vùng giải phóng tại miền Nam.",
+      "tags": [
+        "post-revolution",
+        "1954–1975 (Miền Bắc)",
+        "1954-1975"
+      ]
+    },
+    {
+      "id": "post-revolution-032",
+      "period": "post-revolution",
+      "era": "1954–1975 (Miền Bắc)",
+      "year": "1954-1975",
+      "yearStart": 1954,
+      "yearEnd": 1954,
+      "images": {
+        "thumbnail": "/images/post-revolution/200-dong-1970.webp",
+        "gallery": [
+          "/images/post-revolution/200-dong-1970.webp"
+        ]
+      },
+      "title": "Tiền Ngân hàng Nhà nước - Mệnh giá",
+      "titleVietnamese": "Tiền Ngân hàng Nhà nước - Mệnh giá",
+      "description": "Các mệnh giá:- 1 đồng, 2 đồng, 5 đồng, 10 đồng, 20 đồng, 50 đồng, 100 đồng.- Một số đợt sau có phát hành thêm mệnh giá 200 đồng (năm 1972).Chất liệu và kỹ thuật in:- Giấy tốt hơn so với giai đoạn kháng chiến, in tại Nhà in Ngân hàng hoặc tại Trung Quốc – Liên Xô.- Màu sắc rõ, họa tiết tinh xảo hơn.",
+      "tags": [
+        "post-revolution",
+        "1954–1975 (Miền Bắc)",
+        "1954-1975"
+      ]
+    },
+    {
+      "id": "post-revolution-033",
+      "period": "post-revolution",
+      "era": "1954–1975 (Miền Bắc)",
+      "year": "1954-1975",
+      "yearStart": 1954,
+      "yearEnd": 1954,
+      "images": {
+        "thumbnail": "/images/post-revolution/500-dong-1970.webp",
+        "gallery": [
+          "/images/post-revolution/500-dong-1970.webp"
+        ]
+      },
+      "title": "Tiền Ngân hàng Nhà nước - Hình ảnh",
+      "titleVietnamese": "Tiền Ngân hàng Nhà nước - Hình ảnh",
+      "description": "Hình ảnh trên tiền:- Mặt trước: Hình Chủ tịch Hồ Chí Minh, Quốc huy Việt Nam Dân chủ Cộng hòa.- Mặt sau: Hình ảnh sản xuất công – nông nghiệp, nhà máy, nông dân, bộ đội, biểu trưng cho công cuộc xây dựng CNXH.",
+      "tags": [
+        "post-revolution",
+        "1954–1975 (Miền Bắc)",
+        "1954-1975"
+      ]
+    },
+    {
+      "id": "post-revolution-034",
+      "period": "post-revolution",
+      "era": "1954–1975 (Miền Bắc)",
+      "year": "1954-1975",
+      "yearStart": 1954,
+      "yearEnd": 1954,
+      "images": {
+        "thumbnail": "/images/post-revolution/bo-tien-giay-nam-1951-do-ngan-hang-quoc-gia-viet-nam-tien-than-cua-ngan-hang-nha-nuoc-hien-nay-phat-hanh-10385078.jpg",
+        "gallery": [
+          "/images/post-revolution/bo-tien-giay-nam-1951-do-ngan-hang-quoc-gia-viet-nam-tien-than-cua-ngan-hang-nha-nuoc-hien-nay-phat-hanh-10385078.jpg"
+        ]
+      },
+      "title": "Tiền Ngân hàng Nhà nước - Thông tin",
+      "titleVietnamese": "Tiền Ngân hàng Nhà nước - Thông tin",
+      "description": "Thông tin trên tiền:- Có dòng chữ Ngân hàng Quốc gia Việt Nam (trước 1960) hoặc Ngân hàng Nhà nước Việt Nam (sau 1960).- Ghi rõ mệnh giá bằng chữ và số, có ký hiệu in nổi, số sê-ri đỏ.",
+      "tags": [
+        "post-revolution",
+        "1954–1975 (Miền Bắc)",
+        "1954-1975"
+      ]
+    },
+    {
+      "id": "post-revolution-035",
+      "period": "post-revolution",
+      "era": "1954–1975 (Miền Bắc)",
+      "year": "1954-1975",
+      "yearStart": 1954,
+      "yearEnd": 1954,
+      "images": {
+        "thumbnail": "/images/post-revolution/mot-dong-tien-giai-doan-1959-1978-10402569.jpg",
+        "gallery": [
+          "/images/post-revolution/mot-dong-tien-giai-doan-1959-1978-10402569.jpg"
+        ]
+      },
+      "title": "Tiền Ngân hàng Nhà nước",
+      "titleVietnamese": "Tiền Ngân hàng Nhà nước",
+      "description": "Tiền lưu hành giai đoạn 1954-1975 tại miền Bắc Việt Nam",
+      "tags": [
+        "post-revolution",
+        "1954–1975 (Miền Bắc)",
+        "1954-1975"
+      ]
+    },
+    {
+      "id": "post-revolution-036",
+      "period": "post-revolution",
+      "era": "1954–1975 (Miền Bắc)",
+      "year": "1954-1975",
+      "yearStart": 1954,
+      "yearEnd": 1954,
+      "images": {
+        "thumbnail": "/images/post-revolution/vietnam-50-dong-1985-p97.webp",
+        "gallery": [
+          "/images/post-revolution/vietnam-50-dong-1985-p97.webp"
+        ]
+      },
+      "title": "Tiền Ngân hàng Nhà nước",
+      "titleVietnamese": "Tiền Ngân hàng Nhà nước",
+      "description": "Tiền lưu hành giai đoạn 1954-1975 tại miền Bắc Việt Nam",
+      "tags": [
+        "post-revolution",
+        "1954–1975 (Miền Bắc)",
+        "1954-1975"
+      ]
+    },
+    {
+      "id": "post-revolution-037",
+      "period": "post-revolution",
+      "era": "1954–1975 (Miền Nam)",
+      "year": "1954-1975",
+      "yearStart": 1954,
+      "yearEnd": 1954,
+      "images": {
+        "thumbnail": "/images/post-revolution/tien-viet-nam-cong-hoa-2.jpg",
+        "gallery": [
+          "/images/post-revolution/tien-viet-nam-cong-hoa-2.jpg"
+        ]
+      },
+      "title": "Tiền Việt Nam Cộng hòa",
+      "titleVietnamese": "Tiền Việt Nam Cộng hòa",
+      "description": "Tên tiền: Đồng Việt Nam (đôi khi gọi là Đồng VNCH hoặc Đồng Sài Gòn).Ngày phát hành: 22/9/1955 (chính thức lưu hành thay đồng Đông Dương với tỷ lệ 1 đồng VNCH = 1 đồng Đông Dương).Cơ quan phát hành: Ngân hàng Quốc gia Việt Nam (National Bank of Vietnam), trụ sở tại Sài Gòn.Khu vực lưu hành: Toàn miền Nam Việt Nam (từ vĩ tuyến 17 trở vào).",
+      "tags": [
+        "post-revolution",
+        "1954–1975 (Miền Nam)",
+        "1954-1975"
+      ]
+    },
+    {
+      "id": "post-revolution-038",
+      "period": "post-revolution",
+      "era": "1954–1975 (Miền Nam)",
+      "year": "1954-1975",
+      "yearStart": 1954,
+      "yearEnd": 1954,
+      "images": {
+        "thumbnail": "/images/post-revolution/20140731_151252.jpg",
+        "gallery": [
+          "/images/post-revolution/20140731_151252.jpg"
+        ]
+      },
+      "title": "Tiền Việt Nam Cộng hòa - Mệnh giá",
+      "titleVietnamese": "Tiền Việt Nam Cộng hòa - Mệnh giá",
+      "description": "Các mệnh giá:Giai đoạn đầu (1955–1963): 1 đồng, 5 đồng, 10 đồng, 20 đồng, 50 đồng, 100 đồng, 200 đồng, 500 đồng.Giai đoạn sau (1964–1975): có thêm 1000 đồng, 5000 đồng, 10.000 đồng.Chất liệu và kỹ thuật in:- In tại các xưởng ở Mỹ, Anh, Nhật, hoặc Philippines với công nghệ hiện đại.- Giấy cotton cao cấp, có sợi chống giả, watermark.- Màu sắc tươi sáng, thiết kế theo phong cách phương Tây.",
+      "tags": [
+        "post-revolution",
+        "1954–1975 (Miền Nam)",
+        "1954-1975"
+      ]
+    },
+    {
+      "id": "post-revolution-039",
+      "period": "post-revolution",
+      "era": "1954–1975 (Miền Nam)",
+      "year": "1954-1975",
+      "yearStart": 1954,
+      "yearEnd": 1954,
+      "images": {
+        "thumbnail": "/images/post-revolution/z560502567814974d8823de8a67e853e84e960ec232224-4852.jpg",
+        "gallery": [
+          "/images/post-revolution/z560502567814974d8823de8a67e853e84e960ec232224-4852.jpg"
+        ]
+      },
+      "title": "Tiền Việt Nam Cộng hòa - Hình ảnh",
+      "titleVietnamese": "Tiền Việt Nam Cộng hòa - Hình ảnh",
+      "description": "Hình ảnh trên tiền:- Mặt trước: Chân dung các nhân vật lịch sử Việt Nam (Ngô Quyền, Trần Hưng Đạo, Nguyễn Huệ, v.v.), đôi khi là hình ảnh lãnh đạo đương thời.- Mặt sau: Danh lam thắng cảnh, công trình kiến trúc (Chợ Bến Thành, cầu Trường Tiền, đền Ngọc Sơn, cảnh đồng ruộng, tàu bay, v.v.).",
+      "tags": [
+        "post-revolution",
+        "1954–1975 (Miền Nam)",
+        "1954-1975"
+      ]
+    },
+    {
+      "id": "modern-040",
+      "period": "modern",
+      "era": "1990 - nay",
+      "year": "1990-2025",
+      "yearStart": 1990,
+      "yearEnd": 1990,
+      "images": {
+        "thumbnail": "/images/modern/100d-800x800.jpg",
+        "gallery": [
+          "/images/modern/100d-800x800.jpg"
+        ]
+      },
+      "title": "Tiền Polymer Việt Nam",
+      "titleVietnamese": "Tiền Polymer Việt Nam",
+      "description": "Trước thời kỳ Việt Nam sử dụng tiền polymer là các tờ tiền giấy cotton có mệnh giá 10.000 và 20.000 được in năm 1990, tờ 50.000 được phát hành từ 15/10/1994 còn tờ 100.000 từ ngày 1/9/2004. Hiện nay Việt Nam sử dụng tiền polymer cho các mệnh giá cao.",
+      "tags": [
+        "modern",
+        "1990 - nay",
+        "1990-2025"
+      ]
+    }
+  ],
+  "groupedByPeriod": {
+    "feudal": [
+      {
+        "id": "feudal-001",
+        "period": "feudal",
+        "era": "Nhà Đinh",
+        "year": "970",
+        "yearStart": 970,
+        "yearEnd": 970,
+        "images": {
+          "thumbnail": "/images/feudal/nha-dinh/Nhà Đinh 1.jpg",
+          "gallery": [
+            "/images/feudal/nha-dinh/Nhà Đinh 1.jpg"
+          ]
+        },
+        "title": "Thái Bình Hưng Bảo",
+        "titleVietnamese": "Thái Bình Hưng Bảo",
+        "description": "(太平興寶) là tên gọi đồng tiền đầu tiên của Việt Nam do nhà Đinh là một triều đại của người Việt cho đúc bắt đầu từ năm 970. Tiền Thái Bình hưng bảo ra đời góp phần khẳng định nền độc lập tự chủ của dân tộc Việt Nam trên các lĩnh vực kinh tế, chính trị, ngoại giao, văn hóa mà Đinh Tiên Hoàng đã xác lập",
+        "tags": [
+          "feudal",
+          "Nhà Đinh",
+          "970"
+        ]
+      },
+      {
+        "id": "feudal-002",
+        "period": "feudal",
+        "era": "Nhà Đinh",
+        "year": "970",
+        "yearStart": 970,
+        "yearEnd": 970,
+        "images": {
+          "thumbnail": "/images/feudal/nha-dinh/Nhà Đinh 2.jpg",
+          "gallery": [
+            "/images/feudal/nha-dinh/Nhà Đinh 2.jpg"
+          ]
+        },
+        "title": "Thái Bình Hưng Bảo - Đặc điểm",
+        "titleVietnamese": "Thái Bình Hưng Bảo - Đặc điểm",
+        "description": "Các nhà khảo cổ học đã phát hiện ra rằng đồng tiền Thái Bình Hưng Bảo có ba loại khác nhau, với đường kính khoảng 22 mm và có lỗ vuông ở giữa. Mặt sau (lưng) của đồng tiền có chữ Đinh",
+        "tags": [
+          "feudal",
+          "Nhà Đinh",
+          "970"
+        ]
+      },
+      {
+        "id": "feudal-003",
+        "period": "feudal",
+        "era": "Nhà Đinh",
+        "year": "970",
+        "yearStart": 970,
+        "yearEnd": 970,
+        "images": {
+          "thumbnail": "/images/feudal/nha-dinh/Nhà Đinh 3.jpg",
+          "gallery": [
+            "/images/feudal/nha-dinh/Nhà Đinh 3.jpg"
+          ]
+        },
+        "title": "Thái Bình Hưng Bảo - Ý nghĩa chữ",
+        "titleVietnamese": "Thái Bình Hưng Bảo - Ý nghĩa chữ",
+        "description": "Trên mặt đồng tiền ghi bốn chữ Hán Thái Bình Hưng Bảo-太平興寶 đọc chéo,tuần tự từ trên xuống dưới,từ phải sang trái.Trong đó,hai chữ Thái Bình-太平 là chỉ niên hiệu vua,với hàm ý thể hiện ước muốn thiên hạ được thái bình,yên ổn. Còn hai chữ Hưng Bảo-興寶 với chữ Hưng trên đồng tiền đi đôi với chữ Bảo đã nói lên mong muốn cho đất nước,xã hội,kinh tế được hưng thịnh,phát triển",
+        "tags": [
+          "feudal",
+          "Nhà Đinh",
+          "970"
+        ]
+      },
+      {
+        "id": "feudal-004",
+        "period": "feudal",
+        "era": "Nhà Đinh",
+        "year": "970",
+        "yearStart": 970,
+        "yearEnd": 970,
+        "images": {
+          "thumbnail": "/images/feudal/nha-dinh/Nhà Đinh 4.jpg",
+          "gallery": [
+            "/images/feudal/nha-dinh/Nhà Đinh 4.jpg"
+          ]
+        },
+        "title": "Thái Bình Hưng Bảo - Tranh luận",
+        "titleVietnamese": "Thái Bình Hưng Bảo - Tranh luận",
+        "description": "Có tranh luận về việc chữ 大 (Đại) hay 太 (Thái) mới là chữ chính xác trên tiền — mặc dù niên hiệu là Thái Bình. Nhưng chữ Thái-太 trên tiền lại không có nét chấm hay phẩy dưới chữ Đại- 大 nên việc đọc tên tiền là Thái Bình hay Đại Bình cho đến nay vẫn còn nhiều tranh cãi",
+        "tags": [
+          "feudal",
+          "Nhà Đinh",
+          "970"
+        ]
+      },
+      {
+        "id": "feudal-005",
+        "period": "feudal",
+        "era": "Nhà Tiền Lê",
+        "year": "984",
+        "yearStart": 984,
+        "yearEnd": 984,
+        "images": {
+          "thumbnail": "/images/feudal/nha-tien-le/Nhà Tiền Lê 1.jpg",
+          "gallery": [
+            "/images/feudal/nha-tien-le/Nhà Tiền Lê 1.jpg"
+          ]
+        },
+        "title": "Thiên Phúc Trấn Bảo",
+        "titleVietnamese": "Thiên Phúc Trấn Bảo",
+        "description": "Tiền cổ Thiên Phúc Trấn Bảo là loại tiền được cho đúc và lưu hành dưới đời vua Lê Đại Hành triều đại nhà Tiền Lê.Đây được coi là loại tiền thứ hai của người Việt sau loại tiền Thái Bình Hưng Bảo do nhà Đinh cho đúc trước đó.",
+        "tags": [
+          "feudal",
+          "Nhà Tiền Lê",
+          "984"
+        ]
+      },
+      {
+        "id": "feudal-006",
+        "period": "feudal",
+        "era": "Nhà Tiền Lê",
+        "year": "984",
+        "yearStart": 984,
+        "yearEnd": 984,
+        "images": {
+          "thumbnail": "/images/feudal/nha-tien-le/Nhà Tiền Lê 2.jpg",
+          "gallery": [
+            "/images/feudal/nha-tien-le/Nhà Tiền Lê 2.jpg"
+          ]
+        },
+        "title": "Thiên Phúc Trấn Bảo - Hình dạng",
+        "titleVietnamese": "Thiên Phúc Trấn Bảo - Hình dạng",
+        "description": "Tiền Thiên Phúc Trấn Bảo-天福鎮寶 được đúc và lưu hành dưới triều đại Tiền Lê có dạng hình tròn lỗ vuông thể hiện quan niệm trời tròn đất vuông của con người khi xưa",
+        "tags": [
+          "feudal",
+          "Nhà Tiền Lê",
+          "984"
+        ]
+      },
+      {
+        "id": "feudal-007",
+        "period": "feudal",
+        "era": "Nhà Tiền Lê",
+        "year": "984",
+        "yearStart": 984,
+        "yearEnd": 984,
+        "images": {
+          "thumbnail": "/images/feudal/nha-tien-le/Nhà Tiền Lê 3.jpg",
+          "gallery": [
+            "/images/feudal/nha-tien-le/Nhà Tiền Lê 3.jpg"
+          ]
+        },
+        "title": "Thiên Phúc Trấn Bảo - Ý nghĩa",
+        "titleVietnamese": "Thiên Phúc Trấn Bảo - Ý nghĩa",
+        "description": "Mặt trước của đồng tiền có ghi bốn chữ Thiên Phúc Trấn Bảo-天福鎮寶 được đọc chéo,tuần tự từ trên xuống dưới,từ phải qua trái.Trong đó hai chữ Thiên Phúc-天福 là chỉ niên hiệu của nhà vua với ý nghĩa là Trời ban phúc.Hai chữ còn lại Trấn Bảo-鎮寶 dùng để chỉ loại tiền",
+        "tags": [
+          "feudal",
+          "Nhà Tiền Lê",
+          "984"
+        ]
+      },
+      {
+        "id": "feudal-008",
+        "period": "feudal",
+        "era": "Nhà Lý",
+        "year": "1010",
+        "yearStart": 1010,
+        "yearEnd": 1010,
+        "images": {
+          "thumbnail": "/images/feudal/nha-ly/Nhà Lý 1.jpg",
+          "gallery": [
+            "/images/feudal/nha-ly/Nhà Lý 1.jpg"
+          ]
+        },
+        "title": "Thuận Thiên Đại Bảo",
+        "titleVietnamese": "Thuận Thiên Đại Bảo",
+        "description": "Khi lên ngôi vua Lý Thái Tổ đã cho thực hiện một trong những chính sách về kinh tế đó chính là đúc tiền phục vụ cho đời sống buôn bán,giao thương trong nước cũng như để thể hiện sự tồn tại của vương triều cho ngàn đời hậu thế.Tên tiền là Thuận Thiên Đại Bảo-順 天 大 寶",
+        "tags": [
+          "feudal",
+          "Nhà Lý",
+          "1010"
+        ]
+      },
+      {
+        "id": "feudal-009",
+        "period": "feudal",
+        "era": "Nhà Lý",
+        "year": "1010",
+        "yearStart": 1010,
+        "yearEnd": 1010,
+        "images": {
+          "thumbnail": "/images/feudal/nha-ly/Nhà Lý 2.jpg",
+          "gallery": [
+            "/images/feudal/nha-ly/Nhà Lý 2.jpg"
+          ]
+        },
+        "title": "Thuận Thiên Đại Bảo - Hình dạng",
+        "titleVietnamese": "Thuận Thiên Đại Bảo - Hình dạng",
+        "description": "Tiền đồng do vua Lý Thái Tổ cho đúc có dạng hình tròn,lỗ vuông nhằm biểu tượng cho nhân quan vũ trụ của con người khi ấy là trời tròn đất vuông.Trên mặt trước của đồng tiền có ghi bốn chữ Hán đối xứng cân chỉnh ở các cạnh của lỗ vuông,đọc chéo",
+        "tags": [
+          "feudal",
+          "Nhà Lý",
+          "1010"
+        ]
+      },
+      {
+        "id": "feudal-010",
+        "period": "feudal",
+        "era": "Nhà Lý",
+        "year": "1010",
+        "yearStart": 1010,
+        "yearEnd": 1010,
+        "images": {
+          "thumbnail": "/images/feudal/nha-ly/Nhà Lý 3.jpg",
+          "gallery": [
+            "/images/feudal/nha-ly/Nhà Lý 3.jpg"
+          ]
+        },
+        "title": "Thuận Thiên Đại Bảo - Ý nghĩa",
+        "titleVietnamese": "Thuận Thiên Đại Bảo - Ý nghĩa",
+        "description": "Hai chữ Thuận Thiên-順 天 là niên hiệu của vua,con hai chữ大 寶 là thể hiện đồng tiền có giá trị to",
+        "tags": [
+          "feudal",
+          "Nhà Lý",
+          "1010"
+        ]
+      },
+      {
+        "id": "feudal-011",
+        "period": "feudal",
+        "era": "Nhà Hồ",
+        "year": "1396",
+        "yearStart": 1396,
+        "yearEnd": 1396,
+        "images": {
+          "thumbnail": "/images/feudal/nha-ho/Thông Bảo Hội Sao vẽ lại.jpg",
+          "gallery": [
+            "/images/feudal/nha-ho/Thông Bảo Hội Sao vẽ lại.jpg"
+          ]
+        },
+        "title": "Thông Bảo Hội Sao",
+        "titleVietnamese": "Thông Bảo Hội Sao",
+        "description": "Thông Bảo Hội Sao là tiền giấy đầu tiên của Việt Nam, do Hồ Quý Ly ban hành vào năm 1396. Triều đình ra lệnh thu hồi toàn bộ tiền đồng và cấm dân chúng tàng trữ hay sử dụng tiền đồng; ai vi phạm bị coi như làm tiền giả.Tiền giấy được in với các họa tiết khác nhau để phân biệt mệnh giá: Tờ 10 đồng vẽ rêu, 30 đồng vẽ sóng, 1 tiền vẽ mây, 2 tiền vẽ rùa, 3 tiền vẽ lân, 5 tiền vẽ phượng, và 1 quan vẽ rồng.",
+        "tags": [
+          "feudal",
+          "Nhà Hồ",
+          "1396"
+        ]
+      },
+      {
+        "id": "feudal-012",
+        "period": "feudal",
+        "era": "Nhà Hồ",
+        "year": "1396",
+        "yearStart": 1396,
+        "yearEnd": 1396,
+        "images": {
+          "thumbnail": "/images/feudal/nha-ho/Thông Bảo Hội Sao vẽ lại 2.jpg",
+          "gallery": [
+            "/images/feudal/nha-ho/Thông Bảo Hội Sao vẽ lại 2.jpg"
+          ]
+        },
+        "title": "Thông Bảo Hội Sao - Thất bại",
+        "titleVietnamese": "Thông Bảo Hội Sao - Thất bại",
+        "description": "Chính sách này nhằm tập trung kim loại đồng để đúc vũ khí. Tuy nhiên, tiền giấy không được người dân tin dùng và chính sách này đã thất bại, không được triều đại sau kế thừa.Hiện tại không còn bất kỳ tờ tiền Thông Bảo Hội Sao nào còn sót lại. Tuy nhiên, dựa trên các ghi chép lịch sử, các nhà nghiên cứu đã phác họa lại.",
+        "tags": [
+          "feudal",
+          "Nhà Hồ",
+          "1396"
+        ]
+      },
+      {
+        "id": "feudal-013",
+        "period": "feudal",
+        "era": "Hậu Lê – Mạc – Lê Trung Hưng",
+        "year": "1740-1786",
+        "yearStart": 1740,
+        "yearEnd": 1740,
+        "images": {
+          "thumbnail": "/images/feudal/hau-le-mac-le-trung-hung/Cảnh Hưng Thông Bảo.jpg",
+          "gallery": [
+            "/images/feudal/hau-le-mac-le-trung-hung/Cảnh Hưng Thông Bảo.jpg"
+          ]
+        },
+        "title": "Cảnh Hưng Thông Bảo",
+        "titleVietnamese": "Cảnh Hưng Thông Bảo",
+        "description": "Cảnh Hưng Thông Bảo (景興通寶) là loại tiền đồng được đúc và lưu hành phổ biến dưới thời vua Lê Hiển Tông, niên hiệu Cảnh Hưng (1740–1786) thuộc triều Lê Trung Hưng. Đây là loại tiền kim loại phổ biến nhất trong thời kỳ này, có hình tròn, lỗ vuông ở giữa, đúc bằng đồng.Mặt trước của đồng tiền có bốn chữ Hán Cảnh Hưng Thông Bảo.Ngoài tiền lưu hành thông thường, triều đại này cũng đúc các đồng tiền thưởng (loại tiền lớn, hiếm) để ban cho những người có công.",
+        "tags": [
+          "feudal",
+          "Hậu Lê – Mạc – Lê Trung Hưng",
+          "1740-1786"
+        ]
+      },
+      {
+        "id": "feudal-014",
+        "period": "feudal",
+        "era": "Hậu Lê – Mạc – Lê Trung Hưng",
+        "year": "1470-1497",
+        "yearStart": 1470,
+        "yearEnd": 1470,
+        "images": {
+          "thumbnail": "/images/feudal/hau-le-mac-le-trung-hung/Hồng Đức Thông Bảo (洪德通寶).jpg",
+          "gallery": [
+            "/images/feudal/hau-le-mac-le-trung-hung/Hồng Đức Thông Bảo (洪德通寶).jpg"
+          ]
+        },
+        "title": "Hồng Đức Thông Bảo",
+        "titleVietnamese": "Hồng Đức Thông Bảo",
+        "description": "Hồng Đức Thông Bảo (洪德通寳) là đồng tiền được đúc dưới thời vua Lê Thánh Tông (niên hiệu Hồng Đức, 1470-1497), giai đoạn thịnh trị nhất của triều Hậu Lê (thường gọi là Hồng Đức Thịnh Trị).Đây là một trong những đồng tiền được đánh giá cao về mặt kỹ thuật đúc và chất lượng đồng. Tiền thường dày dặn, chữ viết sắc nét, gọn gàng.Giống như các loại tiền truyền thống, tiền có hình tròn, lỗ vuông ở giữa, mặt trước có 4 chữ Hán Hồng Đức Thông Bảo.Do được đúc trong thời kỳ đất nước phát triển rực rỡ, kinh tế phồn vinh, nhu cầu trao đổi lớn nên tiền Hồng Đức Thông Bảo được đúc với số lượng nhiều và được lưu hành rộng rãi, giữ vai trò quan trọng trong hệ thống tiền tệ thời Hậu Lê.",
+        "tags": [
+          "feudal",
+          "Hậu Lê – Mạc – Lê Trung Hưng",
+          "1470-1497"
+        ]
+      },
+      {
+        "id": "feudal-015",
+        "period": "feudal",
+        "era": "Tây Sơn",
+        "year": "1788-1802",
+        "yearStart": 1788,
+        "yearEnd": 1788,
+        "images": {
+          "thumbnail": "/images/feudal/tay-son/Tây Sơn 2.jpg",
+          "gallery": [
+            "/images/feudal/tay-son/Tây Sơn 2.jpg"
+          ]
+        },
+        "title": "Tiền Tây Sơn",
+        "titleVietnamese": "Tiền Tây Sơn",
+        "description": "Mục đích: Khẳng định chính quyền mới, thay thế tiền Lê – Nguyễn trước đó. Chất liệu: Chủ yếu đồng, ít kẽm (do khan hiếm đồng); vàng, bạc chỉ dùng để thưởng công hoặc nghi lễ.Hình dạng: Tròn, lỗ vuông giữa; đúc thủ công, nét chữ khắc nổi hơi thô.",
+        "tags": [
+          "feudal",
+          "Tây Sơn",
+          "1788-1802"
+        ]
+      },
+      {
+        "id": "feudal-016",
+        "period": "feudal",
+        "era": "Tây Sơn",
+        "year": "1788-1802",
+        "yearStart": 1788,
+        "yearEnd": 1788,
+        "images": {
+          "thumbnail": "/images/feudal/tay-son/Tây Sơn 1.jpg",
+          "gallery": [
+            "/images/feudal/tay-son/Tây Sơn 1.jpg"
+          ]
+        },
+        "title": "Tiền Tây Sơn - Các niên hiệu",
+        "titleVietnamese": "Tiền Tây Sơn - Các niên hiệu",
+        "description": "Niên hiệu: Thái Đức thông bảo, Quang Trung thông bảo/đại bảo, Cảnh Thịnh thông bảo/đại bảo, Bảo Hưng thông bảo.Đặc điểm: Kích thước không đều, số lượng lớn, lưu hành rộng ở miền Trung và Bắc Trung Bộ.(Nguồn: Báo Thanh Niên, Báo Thời Báo Ngân Hàng, Bảo tàng Lịch sử Quốc gia)",
+        "tags": [
+          "feudal",
+          "Tây Sơn",
+          "1788-1802"
+        ]
+      },
+      {
+        "id": "feudal-017",
+        "period": "feudal",
+        "era": "Nhà Nguyễn",
+        "year": "1926-1945",
+        "yearStart": 1926,
+        "yearEnd": 1926,
+        "images": {
+          "thumbnail": "/images/feudal/nha-nguyen/Nguyễn.jpg",
+          "gallery": [
+            "/images/feudal/nha-nguyen/Nguyễn.jpg"
+          ]
+        },
+        "title": "Bảo Đại Thông Bảo",
+        "titleVietnamese": "Bảo Đại Thông Bảo",
+        "description": "Hoàn cảnh: Vua cuối cùng triều Nguyễn, phát hành tiền tượng trưng song song với tiền Đông Dương. Chất liệu: Có đủ đồng – bạc – vàng.Bảo Đại thông bảo (đồng) → lưu hành.Bảo Đại bảo giám (bạc, vàng) → dùng trong lễ nghi, thưởng công.",
+        "tags": [
+          "feudal",
+          "Nhà Nguyễn",
+          "1926-1945"
+        ]
+      },
+      {
+        "id": "feudal-018",
+        "period": "feudal",
+        "era": "Nhà Nguyễn",
+        "year": "1926-1945",
+        "yearStart": 1926,
+        "yearEnd": 1926,
+        "images": {
+          "thumbnail": "/images/feudal/nha-nguyen/Nhà Nguyễn 2.jpg",
+          "gallery": [
+            "/images/feudal/nha-nguyen/Nhà Nguyễn 2.jpg"
+          ]
+        },
+        "title": "Bảo Đại Thông Bảo - Đặc điểm",
+        "titleVietnamese": "Bảo Đại Thông Bảo - Đặc điểm",
+        "description": "Đặc điểm: Dập máy tinh xảo, chữ 保大通寳 rõ nét, viền đều; có bản trang trí rồng phượng.Ý nghĩa: Là đồng tiền phong kiến cuối cùng trước khi Việt Nam chuyển sang thời kỳ hiện đại (sau 1945).(Nguồn: Báo Dân Việt, Báo Mới, Bảo tàng TP.HCM)",
+        "tags": [
+          "feudal",
+          "Nhà Nguyễn",
+          "1926-1945"
+        ]
+      }
+    ],
+    "french-colonial": [
+      {
+        "id": "french-colonial-019",
+        "period": "french-colonial",
+        "era": "1885–1906",
+        "year": "1885-1906",
+        "yearStart": 1885,
+        "yearEnd": 1885,
+        "images": {
+          "thumbnail": "/images/french-colonial/Dong bac Dong Duong 1900.jpg",
+          "gallery": [
+            "/images/french-colonial/Dong bac Dong Duong 1900.jpg"
+          ]
+        },
+        "title": "Piastre de Commerce",
+        "titleVietnamese": "Piastre de Commerce",
+        "description": "Tên tiền: Piastre de Commerce / Piastre de l'Indochine (đầu kỳ) Đơn vị: 1 piastre = 100 cent (hoặc centime).Cơ quan phát hành: Ngân hàng Đông Dương (Banque de l'Indochine – BIC)Đặc điểm:Năm 1885, đồng piastre bạc đầu tiên lưu hành chính thức khắp Đông Dương (thay thế tiền địa phương Nam – Bắc Kỳ).Tiền bạc 0.900, nặng 27,2156 g, hình Nữ thần Tự do ngồi, tượng trưng cho Cộng hòa Pháp.Song song, có tiền đồng, sapèque, cent (đục lỗ, ghi Hán – Pháp – Quốc ngữ).Chưa có tiền giấy phổ biến, giao dịch chủ yếu bằng bạc và đồng.Mục đích: thống nhất hệ tiền tệ giữa các xứ (Nam, Trung, Bắc, Lào, Campuchia).→ Giai đoạn hình thành hệ thống tiền tệ thuộc địa, còn mang nặng yếu tố kim loại và hình tượng Pháp hóa.",
+        "tags": [
+          "french-colonial",
+          "1885–1906",
+          "1885-1906"
+        ]
+      },
+      {
+        "id": "french-colonial-020",
+        "period": "french-colonial",
+        "era": "1906-1930",
+        "year": "1906-1930",
+        "yearStart": 1906,
+        "yearEnd": 1906,
+        "images": {
+          "thumbnail": "/images/french-colonial/Tien giay 1906-1930.png",
+          "gallery": [
+            "/images/french-colonial/Tien giay 1906-1930.png"
+          ]
+        },
+        "title": "Piastre de l'Indochine",
+        "titleVietnamese": "Piastre de l'Indochine",
+        "description": "Tên tiền: Piastre de l'Indochine Đơn vị: Piastre – Cent.Cơ quan phát hành: Ngân hàng Đông Dương (BIC).Đặc điểm:Lần đầu xuất hiện tiền giấy quy mô lớn, in tại Paris hoặc Hà Nội.Trên tiền có hình ba thiếu nữ Đông Dương (Việt, Lào, Khmer) – biểu tượng văn hóa bản xứ dưới ảnh hưởng Pháp.Tiền giấy và tiền kim loại cùng lưu hành song song.Có đủ mệnh giá: 1, 5, 20, 100, 500 piastre.Chữ trên tiền bằng Pháp, Hán, Quốc ngữ, Khmer, Lào.Tiền xu vẫn duy trì nhưng dần giảm hàm lượng bạc do khủng hoảng giá bạc (nhất là sau Thế chiến I).→ Giai đoạn vàng của đồng Đông Dương, phản ánh quyền lực tài chính của Pháp ở Viễn Đông.",
+        "tags": [
+          "french-colonial",
+          "1906-1930",
+          "1906-1930"
+        ]
+      },
+      {
+        "id": "french-colonial-021",
+        "period": "french-colonial",
+        "era": "1930-1945",
+        "year": "1930-1945",
+        "yearStart": 1930,
+        "yearEnd": 1930,
+        "images": {
+          "thumbnail": "/images/french-colonial/Tien giay 1906-1930.png",
+          "gallery": [
+            "/images/french-colonial/Tien giay 1906-1930.png"
+          ]
+        },
+        "title": "Piastre Đông Dương - Thời kỳ khủng hoảng",
+        "titleVietnamese": "Piastre Đông Dương - Thời kỳ khủng hoảng",
+        "description": "Tên tiền: Piastre Đông Dương Cơ quan phát hành: Banque de l'Indochine (vẫn do Pháp kiểm soát, sau đó Nhật chiếm).Đặc điểm:Ảnh hưởng khủng hoảng kinh tế 1929–1933, giá bạc rớt mạnh → Pháp giảm độ bạc, thay bằng niken, đồng, nhôm.Nhiều mẫu tiền mới (20 cent, 10 cent, 5 cent) bằng hợp kim, tiền nhôm xuất hiện.1940–1945, Nhật chiếm Đông Dương → cho phép lưu hành tiền quân phiệt Nhật (yen Đông Dương) song song với piastre.Mất ổn định tiền tệ, lạm phát tăng, người dân tích trữ bạc và vàng.→ Giai đoạn suy yếu của đồng Đông Dương, bị chiến tranh và chiếm đóng làm mất giá trị thực.",
+        "tags": [
+          "french-colonial",
+          "1930-1945",
+          "1930-1945"
+        ]
+      },
+      {
+        "id": "french-colonial-022",
+        "period": "french-colonial",
+        "era": "1945-1954",
+        "year": "1945-1954",
+        "yearStart": 1945,
+        "yearEnd": 1945,
+        "images": {
+          "thumbnail": "/images/french-colonial/1945-1954 song hanh.jpg",
+          "gallery": [
+            "/images/french-colonial/1945-1954 song hanh.jpg"
+          ]
+        },
+        "title": "Piastre Đông Dương và Giấy bạc Việt Minh",
+        "titleVietnamese": "Piastre Đông Dương và Giấy bạc Việt Minh",
+        "description": "Tên tiền: Piastre Đông Dương (Pháp) và Giấy bạc Việt Minh Cơ quan phát hành:Vùng Pháp kiểm soát: Banque de l'Indochine và Cục Quản lý tiền tệ Pháp.Vùng kháng chiến: Chính phủ Việt Minh phát hành Giấy bạc Cụ Hồ (Việt Nam Dân chủ Cộng hòa).Đặc điểm:Pháp vẫn in piastre bằng niken – đồng, nhôm và tiền giấy in ở Paris, Sài Gòn.Việt Minh phát hành tiền đồng Việt Nam để thay thế piastre trong vùng tự do.Sau Hiệp định Genève 1954, Pháp rút, hệ thống piastre Đông Dương chấm dứt hoàn toàn, thay bằng tiền quốc gia riêng ở Việt Nam, Lào, Campuchia.→ Giai đoạn cuối cùng, đánh dấu sự sụp đổ của hệ thống tiền thuộc địa Pháp và sự ra đời của tiền tệ độc lập.",
+        "tags": [
+          "french-colonial",
+          "1945-1954",
+          "1945-1954"
+        ]
+      }
+    ],
+    "post-revolution": [
+      {
+        "id": "post-revolution-023",
+        "period": "post-revolution",
+        "era": "1945–1951",
+        "year": "1945-1951",
+        "yearStart": 1945,
+        "yearEnd": 1945,
+        "images": {
+          "thumbnail": "/images/post-revolution/1945-1951 (1).jpg",
+          "gallery": [
+            "/images/post-revolution/1945-1951 (1).jpg"
+          ]
+        },
+        "title": "Giấy bạc Cụ Hồ",
+        "titleVietnamese": "Giấy bạc Cụ Hồ",
+        "description": "Giấy bạc Việt Nam Dân chủ Cộng hòa – Giấy bạc Cụ Hồ -Ngày phát hành đầu tiên: 31/1/1946.-Cơ quan phát hành: Bộ Tài chính Việt Nam Dân chủ Cộng hòa.-Tên gọi thường dùng: Giấy bạc Cụ Hồ (vì có in chân dung Chủ tịch Hồ Chí Minh).-Chất liệu: Giấy, in thủ công tại chiến khu (chủ yếu là Việt Bắc).-Mệnh giá: 1 đồng, 5 đồng, 10 đồng, 20 đồng, 50 đồng, 100 đồng.",
+        "tags": [
+          "post-revolution",
+          "1945–1951",
+          "1945-1951"
+        ]
+      },
+      {
+        "id": "post-revolution-024",
+        "period": "post-revolution",
+        "era": "1945–1951",
+        "year": "1945-1951",
+        "yearStart": 1945,
+        "yearEnd": 1945,
+        "images": {
+          "thumbnail": "/images/post-revolution/1945-1951 (2).jpg",
+          "gallery": [
+            "/images/post-revolution/1945-1951 (2).jpg"
+          ]
+        },
+        "title": "Giấy bạc Cụ Hồ - Thiết kế",
+        "titleVietnamese": "Giấy bạc Cụ Hồ - Thiết kế",
+        "description": "Đặc điểm thiết kế:+ Mặt trước: Chân dung Hồ Chí Minh, dòng chữ Việt Nam Dân chủ Cộng hòa.+ Mặt sau: Hoa văn dân tộc, số sê-ri, chữ ký Bộ trưởng Tài chính.+ Có ký hiệu A, B, C… để phân biệt từng đợt in.- Mục đích:+ Thay thế tiền Đông Dương của Pháp.+ Gây quỹ cho chính quyền kháng chiến.+ Tạo niềm tin vào nền tài chính độc lập.",
+        "tags": [
+          "post-revolution",
+          "1945–1951",
+          "1945-1951"
+        ]
+      },
+      {
+        "id": "post-revolution-025",
+        "period": "post-revolution",
+        "era": "1951-1954",
+        "year": "1951-1954",
+        "yearStart": 1951,
+        "yearEnd": 1951,
+        "images": {
+          "thumbnail": "/images/post-revolution/1951-1954 (1).jpg",
+          "gallery": [
+            "/images/post-revolution/1951-1954 (1).jpg"
+          ]
+        },
+        "title": "Tiền Ngân hàng Quốc gia Việt Nam",
+        "titleVietnamese": "Tiền Ngân hàng Quốc gia Việt Nam",
+        "description": "Bối cảnh: - Đến năm 1951, cuộc kháng chiến chống Pháp bước vào giai đoạn phát triển.- Cần có một cơ quan tài chính – ngân hàng thống nhất, có chức năng phát hành tiền, huy động vốn và quản lý tài chính cho cả nước.- Vì vậy, ngày 6/5/1951, Chủ tịch Hồ Chí Minh ký sắc lệnh thành lập Ngân hàng Quốc gia Việt Nam.",
+        "tags": [
+          "post-revolution",
+          "1951-1954",
+          "1951-1954"
+        ]
+      },
+      {
+        "id": "post-revolution-026",
+        "period": "post-revolution",
+        "era": "1951-1954",
+        "year": "1951-1954",
+        "yearStart": 1951,
+        "yearEnd": 1951,
+        "images": {
+          "thumbnail": "/images/post-revolution/1951-1954(2).jpg",
+          "gallery": [
+            "/images/post-revolution/1951-1954(2).jpg"
+          ]
+        },
+        "title": "Tiền Ngân hàng Quốc gia Việt Nam - Đặc điểm",
+        "titleVietnamese": "Tiền Ngân hàng Quốc gia Việt Nam - Đặc điểm",
+        "description": "Đặc điểm của tiền Ngân hàng Quốc gia Việt Nam (1951–1954)- Cơ quan phát hành: Ngân hàng Quốc gia Việt Nam.- Đơn vị tiền tệ: Đồng Việt Nam.- Chất liệu: Giấy in kỹ hơn, màu sắc đa dạng hơn so với giai đoạn 1946.-Các mệnh giá:+ 1 đồng, 5 đồng, 10 đồng, 20 đồng, 50 đồng, 100 đồng, 200 đồng, 500 đồng.",
+        "tags": [
+          "post-revolution",
+          "1951-1954",
+          "1951-1954"
+        ]
+      },
+      {
+        "id": "post-revolution-027",
+        "period": "post-revolution",
+        "era": "1951-1954",
+        "year": "1951-1954",
+        "yearStart": 1951,
+        "yearEnd": 1951,
+        "images": {
+          "thumbnail": "/images/post-revolution/1951-1954 (3).jpg",
+          "gallery": [
+            "/images/post-revolution/1951-1954 (3).jpg"
+          ]
+        },
+        "title": "Tiền Ngân hàng Quốc gia Việt Nam - Hình ảnh",
+        "titleVietnamese": "Tiền Ngân hàng Quốc gia Việt Nam - Hình ảnh",
+        "description": "Hình ảnh trên tiền:+ Hồ Chí Minh, Quốc huy, công nhân – nông dân – bộ đội, cảnh sản xuất, kháng chiến.-Khu vực sử dụng:+Chủ yếu lưu hành ở vùng tự do kháng chiến (miền Bắc),+Ở vùng tạm chiếm của Pháp vẫn dùng đồng Đông Dương.",
+        "tags": [
+          "post-revolution",
+          "1951-1954",
+          "1951-1954"
+        ]
+      },
+      {
+        "id": "post-revolution-028",
+        "period": "post-revolution",
+        "era": "1951-1954",
+        "year": "1951-1954",
+        "yearStart": 1951,
+        "yearEnd": 1951,
+        "images": {
+          "thumbnail": "/images/post-revolution/1951-1954 (4).jpg",
+          "gallery": [
+            "/images/post-revolution/1951-1954 (4).jpg"
+          ]
+        },
+        "title": "Tiền Ngân hàng Quốc gia Việt Nam - Kỹ thuật in",
+        "titleVietnamese": "Tiền Ngân hàng Quốc gia Việt Nam - Kỹ thuật in",
+        "description": "Kỹ thuật in:+Một số bản in được thực hiện ở Trung Quốc do điều kiện kháng chiến.+Màu sắc và chất lượng in cải thiện đáng kể so với giai đoạn đầu.",
+        "tags": [
+          "post-revolution",
+          "1951-1954",
+          "1951-1954"
+        ]
+      },
+      {
+        "id": "post-revolution-029",
+        "period": "post-revolution",
+        "era": "1951-1954",
+        "year": "1951-1954",
+        "yearStart": 1951,
+        "yearEnd": 1951,
+        "images": {
+          "thumbnail": "/images/post-revolution/1951-1954 (5).jpg",
+          "gallery": [
+            "/images/post-revolution/1951-1954 (5).jpg"
+          ]
+        },
+        "title": "Tiền Ngân hàng Quốc gia Việt Nam",
+        "titleVietnamese": "Tiền Ngân hàng Quốc gia Việt Nam",
+        "description": "Tiền lưu hành giai đoạn 1951-1954 với các mệnh giá khác nhau",
+        "tags": [
+          "post-revolution",
+          "1951-1954",
+          "1951-1954"
+        ]
+      },
+      {
+        "id": "post-revolution-030",
+        "period": "post-revolution",
+        "era": "1951-1954",
+        "year": "1951-1954",
+        "yearStart": 1951,
+        "yearEnd": 1951,
+        "images": {
+          "thumbnail": "/images/post-revolution/1951-1954 (6).jpg",
+          "gallery": [
+            "/images/post-revolution/1951-1954 (6).jpg"
+          ]
+        },
+        "title": "Tiền Ngân hàng Quốc gia Việt Nam",
+        "titleVietnamese": "Tiền Ngân hàng Quốc gia Việt Nam",
+        "description": "Tiền lưu hành giai đoạn 1951-1954 với các mệnh giá khác nhau",
+        "tags": [
+          "post-revolution",
+          "1951-1954",
+          "1951-1954"
+        ]
+      },
+      {
+        "id": "post-revolution-031",
+        "period": "post-revolution",
+        "era": "1954–1975 (Miền Bắc)",
+        "year": "1954-1975",
+        "yearStart": 1954,
+        "yearEnd": 1954,
+        "images": {
+          "thumbnail": "/images/post-revolution/50dongluuniemnhnn2001.webp",
+          "gallery": [
+            "/images/post-revolution/50dongluuniemnhnn2001.webp"
+          ]
+        },
+        "title": "Tiền Ngân hàng Nhà nước Việt Nam",
+        "titleVietnamese": "Tiền Ngân hàng Nhà nước Việt Nam",
+        "description": "Tên tiền: Đồng Việt Nam (VNĐ)Ngày phát hành: Đợt đầu phát hành sau cải cách tiền tệ năm 1959, thay thế tiền kháng chiến (1946–1954).Cơ quan phát hành: Ngân hàng Quốc gia Việt Nam (từ 1960 đổi tên thành Ngân hàng Nhà nước Việt Nam).Khu vực lưu hành: Toàn miền Bắc Việt Nam và một số vùng giải phóng tại miền Nam.",
+        "tags": [
+          "post-revolution",
+          "1954–1975 (Miền Bắc)",
+          "1954-1975"
+        ]
+      },
+      {
+        "id": "post-revolution-032",
+        "period": "post-revolution",
+        "era": "1954–1975 (Miền Bắc)",
+        "year": "1954-1975",
+        "yearStart": 1954,
+        "yearEnd": 1954,
+        "images": {
+          "thumbnail": "/images/post-revolution/200-dong-1970.webp",
+          "gallery": [
+            "/images/post-revolution/200-dong-1970.webp"
+          ]
+        },
+        "title": "Tiền Ngân hàng Nhà nước - Mệnh giá",
+        "titleVietnamese": "Tiền Ngân hàng Nhà nước - Mệnh giá",
+        "description": "Các mệnh giá:- 1 đồng, 2 đồng, 5 đồng, 10 đồng, 20 đồng, 50 đồng, 100 đồng.- Một số đợt sau có phát hành thêm mệnh giá 200 đồng (năm 1972).Chất liệu và kỹ thuật in:- Giấy tốt hơn so với giai đoạn kháng chiến, in tại Nhà in Ngân hàng hoặc tại Trung Quốc – Liên Xô.- Màu sắc rõ, họa tiết tinh xảo hơn.",
+        "tags": [
+          "post-revolution",
+          "1954–1975 (Miền Bắc)",
+          "1954-1975"
+        ]
+      },
+      {
+        "id": "post-revolution-033",
+        "period": "post-revolution",
+        "era": "1954–1975 (Miền Bắc)",
+        "year": "1954-1975",
+        "yearStart": 1954,
+        "yearEnd": 1954,
+        "images": {
+          "thumbnail": "/images/post-revolution/500-dong-1970.webp",
+          "gallery": [
+            "/images/post-revolution/500-dong-1970.webp"
+          ]
+        },
+        "title": "Tiền Ngân hàng Nhà nước - Hình ảnh",
+        "titleVietnamese": "Tiền Ngân hàng Nhà nước - Hình ảnh",
+        "description": "Hình ảnh trên tiền:- Mặt trước: Hình Chủ tịch Hồ Chí Minh, Quốc huy Việt Nam Dân chủ Cộng hòa.- Mặt sau: Hình ảnh sản xuất công – nông nghiệp, nhà máy, nông dân, bộ đội, biểu trưng cho công cuộc xây dựng CNXH.",
+        "tags": [
+          "post-revolution",
+          "1954–1975 (Miền Bắc)",
+          "1954-1975"
+        ]
+      },
+      {
+        "id": "post-revolution-034",
+        "period": "post-revolution",
+        "era": "1954–1975 (Miền Bắc)",
+        "year": "1954-1975",
+        "yearStart": 1954,
+        "yearEnd": 1954,
+        "images": {
+          "thumbnail": "/images/post-revolution/bo-tien-giay-nam-1951-do-ngan-hang-quoc-gia-viet-nam-tien-than-cua-ngan-hang-nha-nuoc-hien-nay-phat-hanh-10385078.jpg",
+          "gallery": [
+            "/images/post-revolution/bo-tien-giay-nam-1951-do-ngan-hang-quoc-gia-viet-nam-tien-than-cua-ngan-hang-nha-nuoc-hien-nay-phat-hanh-10385078.jpg"
+          ]
+        },
+        "title": "Tiền Ngân hàng Nhà nước - Thông tin",
+        "titleVietnamese": "Tiền Ngân hàng Nhà nước - Thông tin",
+        "description": "Thông tin trên tiền:- Có dòng chữ Ngân hàng Quốc gia Việt Nam (trước 1960) hoặc Ngân hàng Nhà nước Việt Nam (sau 1960).- Ghi rõ mệnh giá bằng chữ và số, có ký hiệu in nổi, số sê-ri đỏ.",
+        "tags": [
+          "post-revolution",
+          "1954–1975 (Miền Bắc)",
+          "1954-1975"
+        ]
+      },
+      {
+        "id": "post-revolution-035",
+        "period": "post-revolution",
+        "era": "1954–1975 (Miền Bắc)",
+        "year": "1954-1975",
+        "yearStart": 1954,
+        "yearEnd": 1954,
+        "images": {
+          "thumbnail": "/images/post-revolution/mot-dong-tien-giai-doan-1959-1978-10402569.jpg",
+          "gallery": [
+            "/images/post-revolution/mot-dong-tien-giai-doan-1959-1978-10402569.jpg"
+          ]
+        },
+        "title": "Tiền Ngân hàng Nhà nước",
+        "titleVietnamese": "Tiền Ngân hàng Nhà nước",
+        "description": "Tiền lưu hành giai đoạn 1954-1975 tại miền Bắc Việt Nam",
+        "tags": [
+          "post-revolution",
+          "1954–1975 (Miền Bắc)",
+          "1954-1975"
+        ]
+      },
+      {
+        "id": "post-revolution-036",
+        "period": "post-revolution",
+        "era": "1954–1975 (Miền Bắc)",
+        "year": "1954-1975",
+        "yearStart": 1954,
+        "yearEnd": 1954,
+        "images": {
+          "thumbnail": "/images/post-revolution/vietnam-50-dong-1985-p97.webp",
+          "gallery": [
+            "/images/post-revolution/vietnam-50-dong-1985-p97.webp"
+          ]
+        },
+        "title": "Tiền Ngân hàng Nhà nước",
+        "titleVietnamese": "Tiền Ngân hàng Nhà nước",
+        "description": "Tiền lưu hành giai đoạn 1954-1975 tại miền Bắc Việt Nam",
+        "tags": [
+          "post-revolution",
+          "1954–1975 (Miền Bắc)",
+          "1954-1975"
+        ]
+      },
+      {
+        "id": "post-revolution-037",
+        "period": "post-revolution",
+        "era": "1954–1975 (Miền Nam)",
+        "year": "1954-1975",
+        "yearStart": 1954,
+        "yearEnd": 1954,
+        "images": {
+          "thumbnail": "/images/post-revolution/tien-viet-nam-cong-hoa-2.jpg",
+          "gallery": [
+            "/images/post-revolution/tien-viet-nam-cong-hoa-2.jpg"
+          ]
+        },
+        "title": "Tiền Việt Nam Cộng hòa",
+        "titleVietnamese": "Tiền Việt Nam Cộng hòa",
+        "description": "Tên tiền: Đồng Việt Nam (đôi khi gọi là Đồng VNCH hoặc Đồng Sài Gòn).Ngày phát hành: 22/9/1955 (chính thức lưu hành thay đồng Đông Dương với tỷ lệ 1 đồng VNCH = 1 đồng Đông Dương).Cơ quan phát hành: Ngân hàng Quốc gia Việt Nam (National Bank of Vietnam), trụ sở tại Sài Gòn.Khu vực lưu hành: Toàn miền Nam Việt Nam (từ vĩ tuyến 17 trở vào).",
+        "tags": [
+          "post-revolution",
+          "1954–1975 (Miền Nam)",
+          "1954-1975"
+        ]
+      },
+      {
+        "id": "post-revolution-038",
+        "period": "post-revolution",
+        "era": "1954–1975 (Miền Nam)",
+        "year": "1954-1975",
+        "yearStart": 1954,
+        "yearEnd": 1954,
+        "images": {
+          "thumbnail": "/images/post-revolution/20140731_151252.jpg",
+          "gallery": [
+            "/images/post-revolution/20140731_151252.jpg"
+          ]
+        },
+        "title": "Tiền Việt Nam Cộng hòa - Mệnh giá",
+        "titleVietnamese": "Tiền Việt Nam Cộng hòa - Mệnh giá",
+        "description": "Các mệnh giá:Giai đoạn đầu (1955–1963): 1 đồng, 5 đồng, 10 đồng, 20 đồng, 50 đồng, 100 đồng, 200 đồng, 500 đồng.Giai đoạn sau (1964–1975): có thêm 1000 đồng, 5000 đồng, 10.000 đồng.Chất liệu và kỹ thuật in:- In tại các xưởng ở Mỹ, Anh, Nhật, hoặc Philippines với công nghệ hiện đại.- Giấy cotton cao cấp, có sợi chống giả, watermark.- Màu sắc tươi sáng, thiết kế theo phong cách phương Tây.",
+        "tags": [
+          "post-revolution",
+          "1954–1975 (Miền Nam)",
+          "1954-1975"
+        ]
+      },
+      {
+        "id": "post-revolution-039",
+        "period": "post-revolution",
+        "era": "1954–1975 (Miền Nam)",
+        "year": "1954-1975",
+        "yearStart": 1954,
+        "yearEnd": 1954,
+        "images": {
+          "thumbnail": "/images/post-revolution/z560502567814974d8823de8a67e853e84e960ec232224-4852.jpg",
+          "gallery": [
+            "/images/post-revolution/z560502567814974d8823de8a67e853e84e960ec232224-4852.jpg"
+          ]
+        },
+        "title": "Tiền Việt Nam Cộng hòa - Hình ảnh",
+        "titleVietnamese": "Tiền Việt Nam Cộng hòa - Hình ảnh",
+        "description": "Hình ảnh trên tiền:- Mặt trước: Chân dung các nhân vật lịch sử Việt Nam (Ngô Quyền, Trần Hưng Đạo, Nguyễn Huệ, v.v.), đôi khi là hình ảnh lãnh đạo đương thời.- Mặt sau: Danh lam thắng cảnh, công trình kiến trúc (Chợ Bến Thành, cầu Trường Tiền, đền Ngọc Sơn, cảnh đồng ruộng, tàu bay, v.v.).",
+        "tags": [
+          "post-revolution",
+          "1954–1975 (Miền Nam)",
+          "1954-1975"
+        ]
+      }
+    ],
+    "modern": [
+      {
+        "id": "modern-040",
+        "period": "modern",
+        "era": "1990 - nay",
+        "year": "1990-2025",
+        "yearStart": 1990,
+        "yearEnd": 1990,
+        "images": {
+          "thumbnail": "/images/modern/100d-800x800.jpg",
+          "gallery": [
+            "/images/modern/100d-800x800.jpg"
+          ]
+        },
+        "title": "Tiền Polymer Việt Nam",
+        "titleVietnamese": "Tiền Polymer Việt Nam",
+        "description": "Trước thời kỳ Việt Nam sử dụng tiền polymer là các tờ tiền giấy cotton có mệnh giá 10.000 và 20.000 được in năm 1990, tờ 50.000 được phát hành từ 15/10/1994 còn tờ 100.000 từ ngày 1/9/2004. Hiện nay Việt Nam sử dụng tiền polymer cho các mệnh giá cao.",
+        "tags": [
+          "modern",
+          "1990 - nay",
+          "1990-2025"
+        ]
+      }
+    ]
+  }
+}
